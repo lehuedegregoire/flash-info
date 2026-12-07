@@ -6,6 +6,12 @@
     <description>Résumé quotidien ~2 minutes</description>
     <language>fr</language>
     <item>
+      <title>Flash du 7 December 2026</title>
+      <description>Flash du 7 December 2026</description>
+      <pubDate>Mon, 07 Dec 2026 18:02:40 +0100</pubDate>
+      <enclosure url="https://lehuedegregoire.github.io/flash-info/sorties/flash_2026-12-07.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">flash_2026-12-07.mp3</guid>
+    </item><item>
       <title>Flash du 6 December 2026</title>
       <description>Flash du 6 December 2026</description>
       <pubDate>Sun, 06 Dec 2026 15:28:17 +0100</pubDate>
@@ -299,12 +305,6 @@
       <pubDate>Sun, 18 Oct 2026 11:40:36 +0200</pubDate>
       <enclosure url="https://lehuedegregoire.github.io/flash-info/sorties/flash_2026-10-18.mp3" length="0" type="audio/mpeg"/>
       <guid isPermaLink="false">flash_2026-10-18.mp3</guid>
-    </item><item>
-      <title>Flash du 17 October 2026</title>
-      <description>Flash du 17 October 2026</description>
-      <pubDate>Sat, 17 Oct 2026 11:24:11 +0200</pubDate>
-      <enclosure url="https://lehuedegregoire.github.io/flash-info/sorties/flash_2026-10-17.mp3" length="0" type="audio/mpeg"/>
-      <guid isPermaLink="false">flash_2026-10-17.mp3</guid>
     </item>
   </channel>
 </rss>
